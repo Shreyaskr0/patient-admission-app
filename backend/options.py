@@ -10,6 +10,7 @@ WARDS = [
     "Pediatric Ward",
     "Maternity Ward",
     "Surgical Ward",
+    "Cardiac Ward",
 ]
 
 DEPARTMENTS = [
