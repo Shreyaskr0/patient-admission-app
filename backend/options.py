@@ -30,6 +30,7 @@ DOCTORS = [
     "Dr. Kavya Rao",
     "Dr. Suresh Iyer",
     "Dr. Meera Nair",
+    "Dr. Anjan Rao",
 ]
 
 STATUSES = ["Admitted", "Discharged"]
