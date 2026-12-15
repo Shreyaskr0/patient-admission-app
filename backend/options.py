@@ -31,6 +31,7 @@ DOCTORS = [
     "Dr. Suresh Iyer",
     "Dr. Meera Nair",
     "Dr. Anjan Rao",
+    "Dr. Sunder pai",
 ]
 
 STATUSES = ["Admitted", "Discharged"]
