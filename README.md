@@ -36,8 +36,7 @@ npm install
 npm run dev
 ```
 
-Open 
-
+Open http://localhost:5173
 
 ## Screenshots
 
